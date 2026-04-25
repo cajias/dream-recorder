@@ -259,3 +259,6 @@ media/thumbs/*
 
 db/*
 !db/.gitkeep
+.envrc
+CLAUDE.md
+
